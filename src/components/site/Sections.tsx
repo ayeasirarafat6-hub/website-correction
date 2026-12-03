@@ -1,9 +1,9 @@
 import { Link } from "@tanstack/react-router";
 import { useEffect, useRef, useState, type FormEvent, type PointerEvent as RPointerEvent } from "react";
-import servicesVideoAsset from "@/assets/services-plant-real-hd.mp4.asset.json";
-import servicesPosterAsset from "@/assets/services-plant-real-poster.webp.asset.json";
-import whyVideoAsset from "@/assets/why-rooftop-real-hd.mp4.asset.json";
-import whyPosterAsset from "@/assets/why-rooftop-real-poster.webp.asset.json";
+import servicesVideoAsset from "@/assets/services-bg-hd.mp4.asset.json";
+import servicesPosterAsset from "@/assets/services-bg-hd-poster.webp.asset.json";
+import whyVideoAsset from "@/assets/why-engineer-hd.mp4.asset.json";
+import whyPosterAsset from "@/assets/why-engineer-hd-poster.webp.asset.json";
 import legacyWhyPoster from "@/assets/legacy/why-engineer-poster.jpg.asset.json";
 import { SiteVideo } from "@/components/site/SiteVideo";
 import { company, faqs, processSteps, services, whyUs } from "@/lib/site";

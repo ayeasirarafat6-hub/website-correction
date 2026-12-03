@@ -1,7 +1,7 @@
 import { T, useEditable } from "@/lib/editable";
 import qmepLogo from "@/assets/qmep-logo.png.asset.json";
-import footerVideoAsset from "@/assets/services-plant-real-hd.mp4.asset.json";
-import footerPosterAsset from "@/assets/services-plant-real-poster.webp.asset.json";
+import footerVideoAsset from "@/assets/services-bg-hd.mp4.asset.json";
+import footerPosterAsset from "@/assets/services-bg-hd-poster.webp.asset.json";
 import { SiteVideo } from "@/components/site/SiteVideo";
 import { Link, useRouterState } from "@tanstack/react-router";
 import { useCallback, useEffect, useRef, useState, type CSSProperties, type ReactNode } from "react";
@@ -241,9 +241,10 @@ function FooterVideo() {
     const v = ref.current;
     if (!v) return;
     if (window.matchMedia?.("(prefers-reduced-motion: reduce)").matches) return;
+    v.playbackRate = 0.6;
     if (typeof IntersectionObserver === "undefined") { void v.play().catch(() => {}); return; }
     const io = new IntersectionObserver(([e]) => {
-      if (e?.isIntersecting) void v.play().catch(() => {}); else v.pause();
+      if (e?.isIntersecting) { v.playbackRate = 0.6; void v.play().catch(() => {}); } else v.pause();
     }, { rootMargin: "200px 0px" });
     io.observe(v);
     return () => io.disconnect();
